@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Shillong - Your ultimate tourism guide to Scotland of the East">
+    <title>Explore Shillong - Tourism Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+        /* Critical CSS to prevent blank screen / dark blue screen */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffffff;
+            color: #111827;
+            min-height: 100vh;
+        }
+        /* Ensure root is always visible */
+        #root {
+            min-height: 100vh;
+            background-color: #ffffff;
+        }
+        /* Fix for dark blue screen - force white background */
+        html, body, #root {
+            background-color: #ffffff !important;
+        }
+        /* Loading state - lighter color to avoid dark blue perception */
+        .loading-screen {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: #1a7c47 !important;
+            color: white;
+            font-size: 1.5rem;
+        }
+    </style>
+  <script type="module" crossorigin src="/explore-shillong/assets/index-31586092.js"></script>
+  <link rel="stylesheet" href="/explore-shillong/assets/index-be6522e1.css">
+</head>
+<body class="font-poppins">
+    <div id="root">
+        <!-- Loading screen while React loads -->
+        <div class="loading-screen">
+            <div style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🗺️</div>
+                <div>Loading Explore Shillong...</div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
